@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>a-s-h-e-d · freelance developer</title>
-  <meta name="description" content="Freelance developer working in Python, Java and C++: HTTP tooling, game overlays and live match trackers.">
+  <title>a-s-h-e-d</title>
+  <meta name="description" content="Freelance developer. Projects in Java and Python.">
   <meta name="theme-color" content="#09090d">
-  <meta property="og:title" content="a-s-h-e-d · freelance developer">
-  <meta property="og:description" content="HTTP tooling, game overlays and live match trackers, mostly in Python.">
+  <meta property="og:title" content="a-s-h-e-d">
+  <meta property="og:description" content="Freelance developer. Projects in Java and Python.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://a-s-h-e-d.github.io/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🐻</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2309090d'/><text x='32' y='46' text-anchor='middle' font-family='monospace' font-weight='700' font-size='40' fill='%23ececf3'>a</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -30,7 +30,6 @@
     <nav>
       <a href="#projects">projects</a>
       <a href="#stack">stack</a>
-      <a href="#bears">bears</a>
       <a class="nav-gh" href="https://github.com/a-s-h-e-d" target="_blank" rel="noopener">
         <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
         <span>github</span>
@@ -42,16 +41,12 @@
     <!-- ───────────── hero ───────────── -->
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span>freelance development &amp; cybersecurity</p>
+        <p class="eyebrow"><span class="dot"></span>freelance developer</p>
         <h1 class="handle" aria-label="a-s-h-e-d">
           <span>a</span><span class="dash">-</span><span>s</span><span class="dash">-</span><span>h</span><span class="dash">-</span><span>e</span><span class="dash">-</span><span>d</span>
         </h1>
-        <p class="lede">
-          I build tools that <em>read memory</em>, <em>speak HTTP</em> and <em>track live matches</em>.
-          Mostly Python, sometimes Java and C++, always a little bit weird.
-        </p>
         <div class="cta">
-          <a class="btn btn-primary" href="#projects">see the work <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-primary" href="#projects">projects <span aria-hidden="true">↓</span></a>
           <a class="btn btn-ghost" href="https://github.com/a-s-h-e-d" target="_blank" rel="noopener">github.com/a-s-h-e-d <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -62,14 +57,9 @@
           <span class="term-title">ashed@box: ~</span>
         </div>
         <pre class="term-body" id="typed"><span class="p">$</span> whoami
-<span class="o">a-s-h-e-d · freelance dev / security tinkerer</span>
+<span class="o">a-s-h-e-d</span>
 <span class="p">$</span> ls ~/projects
-<span class="o"><b class="c5">EZRequests/</b>  <b class="c4">AshesQOL/</b>  <b class="c2">CS2-Live-Tracker/</b></span>
-<span class="p">$</span> cat ~/now.txt
-<span class="o">shipping python tools, reading process memory,</span>
-<span class="o">breaking things (on purpose)</span>
-<span class="p">$</span> ./dancing_bears.sh --loop
-<span class="o">parade started in <a class="c6 term-link" href="#bears">#bears</a> ↓</span>
+<span class="o"><b class="c6">BaliClient/</b>  <b class="c5">EZRequests/</b>  <b class="c4">AshesQOL/</b></span>
 <span class="p">$</span> <span class="cursor"></span></pre>
       </div>
     </section>
@@ -79,8 +69,54 @@
       <h2 class="section-title reveal"><span class="num">01</span> projects</h2>
 
       <div class="bento">
-        <!-- EZRequests -->
+        <!-- BaliClient -->
         <article class="card card-wide reveal">
+          <div class="card-text">
+            <div class="card-top">
+              <span class="lang"><i style="--lang:#b07219"></i>Java</span>
+              <span class="badge">private repo</span>
+            </div>
+            <h3>BaliClient</h3>
+            <p>
+              A Fabric mod for Minecraft 1.21.11, made for 2b2t and other anarchy servers running Grim.
+              It has 80 modules, including elytra PvP, crystal PvP and a bot that searches for stashes.
+            </p>
+            <ul class="tags">
+              <li>Fabric</li><li>1.21.11</li><li>Grim</li><li>80 modules</li>
+            </ul>
+          </div>
+          <div class="gui" aria-hidden="true">
+            <span class="gui-mark">Bali</span>
+            <div class="gui-panel">
+              <div class="gui-head">Combat</div>
+              <span class="on">AutoCrystal</span>
+              <span class="on">ElytraMace</span>
+              <span>KillAura</span>
+              <span class="on">Surround</span>
+              <span class="on">AutoTotem</span>
+              <span>Criticals</span>
+            </div>
+            <div class="gui-panel">
+              <div class="gui-head">Movement</div>
+              <span class="on">ElytraFly</span>
+              <span class="gui-set">Mode <b>Pitch40</b></span>
+              <span>NoFall</span>
+              <span>Speed</span>
+              <span class="on">Sprint</span>
+            </div>
+            <div class="gui-panel">
+              <div class="gui-head">Render</div>
+              <span class="on">StashFinder</span>
+              <span>ESP</span>
+              <span class="on">HoleESP</span>
+              <span>Tracers</span>
+              <span class="on">Nametags</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- EZRequests -->
+        <article class="card card-wide card-flip reveal">
           <div class="card-text">
             <div class="card-top">
               <span class="lang"><i style="--lang:#3572A5"></i>Python</span>
@@ -88,12 +124,11 @@
             </div>
             <h3>EZRequests</h3>
             <p>
-              A tiny language for HTTP. Write a request as a readable <code>.ezq</code> file, hit
-              <strong>Run</strong>, and a built-in viewer shows the status, headers and pretty-printed JSON.
-              No curl flags, no boilerplate.
+              Write an HTTP request in a short <code>.ezq</code> file and run it. The response status, headers
+              and JSON show up in a viewer window.
             </p>
             <ul class="tags">
-              <li>compiler</li><li>tkinter</li><li>requests</li><li>editor + viewer</li>
+              <li>tkinter</li><li>requests</li>
             </ul>
             <a class="card-link" href="https://github.com/a-s-h-e-d/EZRequests" target="_blank" rel="noopener">view repo <span aria-hidden="true">→</span></a>
           </div>
@@ -113,12 +148,12 @@
 }
 
 <span class="kw">URL</span> <span class="str">"https://jsonplaceholder.typicode.com/posts"</span></pre>
-            <div class="code-out"><span class="ok">● 201 Created</span><span class="dim"> · application/json · 87ms</span></div>
+            <div class="code-out"><span class="ok">● 201 Created</span><span class="dim"> · application/json</span></div>
           </div>
         </article>
 
         <!-- AshesQOL -->
-        <article class="card card-wide card-flip reveal">
+        <article class="card card-wide reveal">
           <div class="card-text">
             <div class="card-top">
               <span class="lang"><i style="--lang:#3572A5"></i>Python</span>
@@ -126,12 +161,11 @@
             </div>
             <h3>AshesQOL</h3>
             <p>
-              An external overlay for Minecraft: Bedrock Edition. It reads the game's memory on its own thread,
-              interpolates positions between ticks and draws ESP, tracers, nametags and a HUD in a transparent,
-              click-through window, driven by a draggable click GUI.
+              An external overlay for Minecraft: Bedrock Edition. It reads the game's memory and draws ESP,
+              tracers, nametags and a HUD in a click-through window.
             </p>
             <ul class="tags">
-              <li>pymem</li><li>PyQt6</li><li>numpy</li><li>auto offset updates</li>
+              <li>pymem</li><li>PyQt6</li><li>numpy</li>
             </ul>
             <a class="card-link" href="https://github.com/a-s-h-e-d/AshesQOL-Minecraft-Bedrock-Client" target="_blank" rel="noopener">view repo <span aria-hidden="true">→</span></a>
           </div>
@@ -160,28 +194,9 @@
           </div>
         </article>
 
-        <!-- CS2 tracker -->
-        <article class="card reveal">
-          <div class="card-top">
-            <span class="lang"><i style="--lang:#3572A5"></i>Python</span>
-            <span class="badge">work in progress</span>
-          </div>
-          <h3>Count-Strike Live Tracker</h3>
-          <p>
-            A live tracker for Counter-Strike 2 premier matches: per-player and per-team data, plus a read on
-            everyone's strengths and weaknesses while the match is still going.
-          </p>
-          <div class="scoreboard" aria-hidden="true">
-            <div class="sb-row"><span class="ct">CT</span><span class="bar"><i style="width:62%"></i></span><span>8</span></div>
-            <div class="sb-row"><span class="t">T</span><span class="bar t"><i style="width:48%"></i></span><span>6</span></div>
-          </div>
-          <a class="card-link" href="https://github.com/a-s-h-e-d/Count-Strike-Live-Tracker" target="_blank" rel="noopener">view repo <span aria-hidden="true">→</span></a>
-        </article>
-
         <!-- more -->
         <a class="card card-more reveal" href="https://github.com/a-s-h-e-d?tab=repositories" target="_blank" rel="noopener">
-          <span class="more-kicker">and more</span>
-          <span class="more-title">everything else lives on GitHub</span>
+          <span class="more-title">More on GitHub</span>
           <span class="more-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
@@ -203,7 +218,7 @@
           </ul>
         </div>
         <div class="stack-group">
-          <h3>tools &amp; platforms</h3>
+          <h3>tools</h3>
           <ul>
             <li><img src="https://skillicons.dev/icons?i=linux" alt="" width="28" height="28" loading="lazy">Linux</li>
             <li><img src="https://skillicons.dev/icons?i=git" alt="" width="28" height="28" loading="lazy">Git</li>
@@ -219,29 +234,11 @@
         </div>
       </div>
     </section>
-
-    <!-- ───────────── bears ───────────── -->
-    <section id="bears" class="section">
-      <h2 class="section-title reveal"><span class="num">03</span> bears</h2>
-      <div class="term bears-term reveal">
-        <div class="term-bar">
-          <span class="lights"><i></i><i></i><i></i></span>
-          <span class="term-title">ashed@box: ~/deadhead — ./dancing_bears.sh --loop</span>
-        </div>
-        <div class="stage" id="stage" aria-label="A row of colorful ASCII bears dancing, a nod to the Grateful Dead's dancing bears." role="img">
-          <div class="track" id="track"></div>
-        </div>
-      </div>
-      <p class="bears-note reveal">
-        Deadhead on the side. These guys have been dancing since <span class="hl">'73</span> and nobody has
-        managed to make them stop.
-      </p>
-    </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year">2026</span> a-s-h-e-d · plain HTML, CSS &amp; JS · hosted on GitHub Pages</p>
-    <p class="psst">psst: type <kbd>b</kbd><kbd>e</kbd><kbd>a</kbd><kbd>r</kbd> anywhere</p>
+    <p>© <span id="year">2026</span> a-s-h-e-d</p>
+    <a href="https://github.com/a-s-h-e-d" target="_blank" rel="noopener">github.com/a-s-h-e-d</a>
   </footer>
 
   <script src="main.js"></script>
